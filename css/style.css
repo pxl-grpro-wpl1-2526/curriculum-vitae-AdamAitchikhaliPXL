@@ -1,0 +1,223 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background: #f0f4f8;
+    color: #333;
+    transition: background 0.5s;
+}
+
+header {
+    background: linear-gradient(135deg, #0976bc, #065a94, #00aaff);
+    background-size: 400% 400%;
+    color: white;
+    text-align: center;
+    padding: 100px 20px 40px 20px; /* extra top-padding voor fixed info */
+    animation: gradientShift 15s ease infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+header .intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #0976bc, #065a94);
+    color: white;
+    z-index: 1000;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+}
+
+header .intro a {
+    color: white;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+header .intro a:hover {
+    color: #00aaff;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 0;
+    animation: fadeInDown 1s ease forwards;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-top: 40px;
+}
+
+.profielfoto img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin: 20px 0;
+    transition: transform 0.4s, box-shadow 0.4s;
+    box-shadow: 0 0 20px rgba(0,123,255,0.4);
+}
+
+.profielfoto img:hover {
+    transform: translateY(5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,1);
+}
+
+.info {
+    background: #ffffff;
+    padding: 12px 20px;
+    border-radius: 16px;
+    display: inline-block;
+    color: #555;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,123,255,0.3);
+}
+
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #0073e6;
+    border-bottom: 3px solid #0073e6;
+    padding-bottom: 8px;
+    animation: fadeInLeft 0.8s ease forwards;
+}
+
+.Talen-tabel {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    margin-top: 15px;
+}
+
+.Talen-tabel th {
+    background: #0073e6;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+    letter-spacing: 1px;
+}
+
+.Talen-tabel td {
+    background: #f0f4f8;
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.Talen-tabel td .progress-container {
+    width: 100%;
+    height: 18px;
+    background: #dce6f1;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.Talen-tabel td .progress-bar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #0976bc, #00aaff);
+    border-radius: 10px;
+    animation: fillProgress 1.2s forwards;
+}
+
+@keyframes fillProgress {
+    from { width: 0; }
+    to { width: var(--progress); }
+}
+
+.Talen-tabel td .progress-text {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+    color: white;
+    font-size: 12px;
+    pointer-events: none;
+}
+
+.Talen-tabel tr:hover td {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.footer {
+    background: linear-gradient(135deg, #0976bc 0%, #065a94 100%);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    margin-top: 40px;
+    font-size: 14px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+    text-shadow: 0 0 10px white;
+}
+
+.footer button {
+    background: #ffffff;
+    color: #0976bc;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    font-weight: bold;
+}
+
+.footer button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,123,255,0.5);
+}
+
+@media (max-width: 575px) {
+    header h1 { font-size: 32px; }
+    .profielfoto img { width: 140px; height: 140px; }
+    section { padding: 15px; margin: 15px; }
+    section h2 { font-size: 20px; }
+    .footer { flex-direction: column; padding: 15px; }
+    .footer button { margin-top: 15px; }
+}
+
+@media (min-width: 992px) {
+    header h1 { font-size: 56px; }
+    .profielfoto img { width: 200px; height: 200px; }
+    section { padding: 35px; }
+    .Talen-tabel { width: 80%; margin: 20px auto; }
+}
