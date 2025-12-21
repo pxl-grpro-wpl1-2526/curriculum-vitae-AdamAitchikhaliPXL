@@ -90,6 +90,7 @@ section {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
+/*WEB-08*/
 section:hover {
     transform: translateY(-10px);
     box-shadow: 0 15px 30px rgba(0,0,0,0.1);
@@ -211,6 +212,7 @@ section h2 {
     font-weight: bold;
 }
 
+/*WEB-08*/
 .footer button:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(0,123,255,0.5);
