@@ -126,6 +126,15 @@ section h2 {
     position: relative;
     overflow: hidden;
 }
+/* WEB-04 */
+.Talen-tabel tbody tr:nth-child(odd) td {
+    background-color: #f0f4f8;
+}
+
+.Talen-tabel tbody tr:nth-child(even) td {
+    background-color: #e6eef7;
+}
+
 
 .Talen-tabel td .progress-container {
     width: 100%;
