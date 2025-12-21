@@ -12,7 +12,7 @@ header {
     background-size: 400% 400%;
     color: white;
     text-align: center;
-    padding: 100px 20px 40px 20px; /* extra top-padding voor fixed info */
+    padding: 100px 20px 40px 20px;
     animation: gradientShift 15s ease infinite;
     position: relative;
     overflow: hidden;
@@ -60,7 +60,7 @@ header h1 {
     transition: transform 0.4s, box-shadow 0.4s;
     box-shadow: 0 0 20px rgba(0,123,255,0.4);
 }
-
+/*WEB-02*/
 .profielfoto img:hover {
     transform: translateY(5px);
     box-shadow: 0 10px 20px rgba(0,0,0,1);
@@ -205,6 +205,22 @@ section h2 {
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(0,123,255,0.5);
 }
+@media (max-width: 575px) {
+    .Talen-tabel {
+        display: none;
+    }
+
+    .talen-mobiel {
+        display: block;
+    }
+}
+
+@media (min-width: 576px) {
+    .talen-mobiel {
+        display: none;
+    }
+}
+
 
 @media (max-width: 575px) {
     header h1 { font-size: 32px; }
@@ -213,6 +229,10 @@ section h2 {
     section h2 { font-size: 20px; }
     .footer { flex-direction: column; padding: 15px; }
     .footer button { margin-top: 15px; }
+    .Talen-tabel {
+        display: none;
+    }
+
 }
 
 @media (min-width: 992px) {
@@ -221,3 +241,9 @@ section h2 {
     section { padding: 35px; }
     .Talen-tabel { width: 80%; margin: 20px auto; }
 }
+@media (min-width: 576px) and (max-width: 991px) {
+    section {
+        margin: 20px;
+    }
+}
+
