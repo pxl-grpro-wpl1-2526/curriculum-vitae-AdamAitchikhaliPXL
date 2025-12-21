@@ -218,6 +218,8 @@ section h2 {
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(0,123,255,0.5);
 }
+
+
 @media (max-width: 575px) {
     .Talen-tabel {
         display: none;
@@ -234,7 +236,7 @@ section h2 {
     }
 }
 
-
+/*WEB-11*/
 @media (max-width: 575px) {
     header h1 { font-size: 32px; }
     .profielfoto img { width: 140px; height: 140px; }
